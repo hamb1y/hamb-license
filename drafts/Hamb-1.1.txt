@@ -136,22 +136,32 @@ as distribution of a copy.
 
 5. Hard forks
 
-A "Hard Fork" is a modified version You distribute to others or publish as
-a separate ongoing project or under a different project name. Private
-internal development, unmodified mirrors and branches maintained solely
-to propose changes upstream are excluded.
+A "Hard Fork" is a modified version of the Work that You publish or
+distribute to others as an independent project. This occurs when You first
+offer that version for adoption in its own right, for example by offering
+standalone releases, publishing a separately maintained package or inviting
+users to install Your version as an alternative to upstream. Keeping the
+upstream name or an open pull request does not exempt such a release.
 
-Before or within 30 calendar days after first distributing or publishing a
-Hard Fork, send the Licensor one written notice identifying the fork's name,
-location, material changes and upstream version or commit. For a nonpublic
-fork, a private repository identifier or product identifier suffices.
-No source disclosure, access credentials or approval are required.
+No notice is required for private internal development, unmodified mirrors,
+or a fork used solely to prepare, test, review or propose upstream changes.
+A public repository, a different repository name, review builds or a closed
+or rejected pull request alone do not make a Hard Fork. If a contribution
+fork later becomes a Hard Fork, the clock starts at the first qualifying
+publication or distribution, regardless of when the repository was created.
+
+You must send the Licensor one written notice per Hard Fork before or no
+later than 72 hours (three consecutive days) after that first qualifying
+publication or distribution. Identify the fork's name and location, material
+changes and upstream version or commit. For nonpublic distributions a private
+repository or product identifier suffices. No approval, source disclosure
+or access credentials are required.
 
 Use the project's designated notice channel or a written contact published
-by the Licensor. A public upstream issue is sufficient if available. If
-no channel is available, retain a dated record of the attempted notice and
-send it within 30 calendar days after learning of an available channel.
-Timely compliance with this fallback satisfies the notice requirement.
+by the Licensor. A public upstream issue suffices if available. If no channel
+is available, keep a dated record of the attempt made within the deadline
+and send notice within 72 hours of learning of an available channel. Timely
+compliance with this fallback satisfies the notice requirement.
 
 6. Names and endorsement
 
@@ -174,7 +184,7 @@ No cure period authorizes a use excluded by Section 3. On termination, stop
 all activities that depend on this License. Reinstatement requires written
 permission from the Licensor. Termination does not affect compliant
 recipients' independent grants or claims arising before termination.
-Sections 1 and 6 through 9 survive to the extent applicable.
+Sections 1 and 6 through 10 survive to the extent applicable.
 
 8. Warranty and liability
 
@@ -208,3 +218,47 @@ the remainder continues in effect. A waiver of one breach does not waive
 another. A separate written license controls for the activities it covers.
 Publication of a different license version does not change the terms already
 granted for a copy or automatically authorize use under the new version.
+
+10. Contributions and future licensing
+
+The "Project Owner" is the person or legal entity expressly named as the
+recipient of contributions in the project's published contribution terms
+before submission. A "Contribution" is original material You intentionally
+submit to that project's designated upstream channel for inclusion after
+receiving notice of this Section and the Project Owner's identity. Merely
+publishing a fork, discussing an idea or sharing material explicitly marked
+as excluded from submission does not constitute a Contribution.
+
+By submitting a Contribution, You grant the Project Owner a worldwide,
+non-exclusive, royalty-free, fully paid, transferable and sublicensable
+license for the full copyright term to exercise all copyright rights in
+the Contribution, including to reproduce, modify, distribute, publicly
+perform, display and make it available, alone or as part of other works.
+This grant is irrevocable to the extent permitted by law. The Project Owner
+may change the project's license and license or relicense the Contribution
+under any present or future terms, including commercial, proprietary or
+open-source terms, without further consent or payment, subject to mandatory
+law. Sections 3 through 6 do not limit this separate grant. It does not
+alter rights already granted to recipients or impose future terms on You.
+
+You represent that You have authority to make this grant. Identify any
+third-party material and its terms at submission. This Section excludes
+third-party rights You do not control and submissions made before these
+terms applied. A separate signed agreement controls to the extent of any
+conflict.
+
+The Project Owner requires a signed assignment before merging a Contribution.
+Submission alone does not transfer ownership. The following assignment takes
+effect when signed by the copyright owner or its authorized representative
+in a record identifying the Project Owner, Contribution and this version:
+
+"I hereby assign to the identified Project Owner all my transferable
+copyright and related economic rights in the identified Contribution,
+worldwide for their full duration, including renewals and extensions,
+subject to prior grants and mandatory law. I retain no ownership in the
+rights transferred. Where assignment is ineffective, the license above
+continues to apply to the extent permitted by law."
+
+No assignment transfers rights the signer does not own or have authority
+to convey. Nonwaivable rights, including applicable statutory termination
+rights, remain unaffected. Section 9 applies to moral rights.
