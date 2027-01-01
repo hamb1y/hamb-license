@@ -50,7 +50,7 @@ The draft does not change the license of any existing release.
 | A startup sells an inference API powered by the Work. | Requires a separate license from the start, regardless of revenue. |
 | A $5 million group sells accounting software with an incidental summarization feature. | Allowed if model access is not the primary purpose and no separately offered feature triggers section 3.2(b). |
 | The same group reaches exactly $100 million under section 3.3. | Existing eligible offerings get a one-time 90-day transition. New offerings get no transition. |
-| A developer publishes a renamed, modified project for free. | Retain notices, credit upstream, describe changes and send the fork notice within 30 days. No approval needed. |
+| A developer publishes a renamed, modified project for free. | Retain notices, credit upstream, describe changes and send the fork notice within 72 hours of first offering it as an independent project. No approval needed. |
 | Someone uses only separately licensed upstream material. | Its own license terms govern. |
 
 ### Before adopting 1.1
@@ -74,3 +74,9 @@ show the terms before acceptance, obtain affirmative agreement from an
 authorized representative and keep the accepted version and date.
 See [MDY Industries v. Blizzard, Ninth Circuit](https://cdn.ca9.uscourts.gov/datastore/opinions/2011/02/17/09-15932.pdf)
 for the distinction between contract and copyright claims.
+
+### Forks and contributions under the 1.1 draft
+
+A public fork for testing a patch needs no notice, even if upstream declines the patch. If you later publish it as an independently maintained package, the 72-hour clock starts then. The separate 30-day cure period under Section 7 begins on receipt of written notice of a material breach.
+
+Before accepting contributions, name the legal person or entity receiving rights and designate the submission channel. Show Section 10 before submission. It authorizes future relicensing, including proprietary licensing. Before merging, collect a [signed assignment](drafts/Contribution-assignment.md) privately from every relevant rights holder, including an employer where applicable. Check that it covers the final changes. Keep the signed record with the exact terms and covered commits. The template does not automate merge checks or transfer earlier contributions.
