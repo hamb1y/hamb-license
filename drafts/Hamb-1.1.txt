@@ -1,0 +1,188 @@
+Hamb License 1.1
+Source-available software license
+
+1. Scope
+
+"Licensor" means the copyright holder identified in the project's copyright
+notice as offering the project under this version, or the person authorized
+to license those rights. Each Licensor grants only rights it controls.
+
+"You" means the person or legal entity exercising the rights below. When
+you act on behalf of an organization, that organization is the licensee.
+
+"Work" means the copyrightable portions of the software, documentation and
+associated files the Licensor expressly offers under this version. References
+to the Work include those portions as modified, translated, compiled or
+incorporated into a larger work.
+
+Separately licensed material remains subject to its own terms, even when
+modified or included in the same file or binary. This License can cover
+original additions to that material without covering the underlying material.
+An omission from a NOTICE file does not change ownership or licensing.
+Independent code, model weights, inputs and outputs are not covered merely
+because they interact with or are processed by the Work.
+
+2. Permission
+
+Subject to Sections 3 through 6, the Licensor grants You a worldwide,
+non-exclusive, royalty-free license under its copyright to use, run, copy,
+modify, adapt, merge, publish, display, perform, communicate to the public,
+distribute, sublicense and sell copies of the Work in source or binary form.
+This includes local, cloud and network deployments. No payment is due under
+this License. The grant lasts for the full copyright term unless terminated
+under Section 7. Rights do not lapse through non-use.
+
+Each recipient of a lawfully distributed copy also receives this offer
+directly from the Licensor. Any sublicense of the Work must preserve these
+terms and may grant no broader rights. You may set separate terms for Your
+own additions, provided they do not restrict the recipient's rights under
+this License in the Work. You need not disclose source code.
+
+Exercising a right that requires this License signifies acceptance of its
+conditions. Nothing here limits an exception, statutory right or permission
+You have independently of this License. All other rights are reserved.
+No express patent license is granted.
+
+3. Commercial scope
+
+3.1 A "Commercial Offering" is either of the following for money or other
+commercial consideration received by You or an Affiliate, directly or
+through an intermediary:
+
+(a) supplying or licensing copies of the Work to third parties, or
+(b) providing a product or service to third parties in which the Work
+    provides or enables functionality, including hosted or API access.
+
+Payment for a bundle or subscription that includes the relevant copy or
+functionality counts even without a separate line item. A voluntary donation
+that buys no access, functionality or other benefit does not count.
+
+Personal use and internal operations, including research, development,
+testing and analytics, are permitted regardless of revenue. Contractors
+may perform those operations solely on Your behalf under Your direction.
+Their compensation for that work alone does not make it a Commercial
+Offering. Providing a paid product or service under 3.1 to customers is
+not internal use merely because the Work runs on private infrastructure.
+
+3.2 This License does not authorize You to exercise Section 2 rights for a
+Commercial Offering if either of the following applies:
+
+(a) Your group revenue under 3.3 is at least US$100,000,000, subject to 3.4.
+(b) The primary purpose of the offering is to give customers access to a
+    large language model or similar AI model for which the Work
+    performs inference. This applies at any revenue level. Assess a separately
+    marketed or separately purchasable service or add-on on its own, even if
+    it can also be bought in a bundle. Consider what customers can actually
+    do with it and how it is marketed, regardless of its name or interface.
+
+For either excluded use, obtain a separate written license covering that
+use before proceeding, except during the transition allowed by 3.4.
+A request for permission or silence from the Licensor is not permission.
+
+3.3 An "Affiliate" is an entity that controls You, that You control or that
+is under common control with You, directly or indirectly. Control means
+holding more than half the voting power or having equivalent legal power
+to direct management.
+
+Group revenue is the combined gross revenue from all activities of You and
+Your current Affiliates, excluding intra-group transactions and counting
+each amount only once. Use Your most recently completed fiscal year, or the
+preceding 12 months if You have no completed fiscal year. Use a calendar
+year if You have no fiscal year. For a newly formed licensee, a year ending
+before formation is not a completed fiscal year. For entities formed during the measurement
+period, count actual revenue since formation within that period. Use the
+same period for all group members. Convert foreign revenue to US dollars
+using a consistently applied, publicly documented average exchange rate
+for the period. Determine eligibility when starting an offering, when the
+measurement period changes and when group membership changes.
+
+3.4 If You first meet or exceed the threshold while lawfully operating a
+Commercial Offering under this License, You may continue that offering for
+90 calendar days starting on the date You first meet or exceed it. This
+one-time transition does not cover new offerings or any use under 3.2(b).
+After that period, if still ineligible, stop the excluded activity unless
+You have obtained the separate license.
+
+4. Notices and attribution
+
+When You distribute copies, retain the applicable copyright, attribution
+and license notices. Include this complete License and any accompanying
+project NOTICE file. Keep source notices in the source. For binaries,
+supply the notices in the package, documentation or accompanying materials.
+Comply separately with all applicable third-party notice requirements.
+
+When You distribute copies or provide third parties with hosted access to
+the Work's functionality, identify the upstream project by its published
+name, credit the copyright holders and briefly describe any material changes
+You made. Place this information in a README, accompanying documentation,
+credits or About screen accessible to recipients or users. For an API,
+accessible API documentation suffices. Hosted access alone does not count
+as distribution of a copy.
+
+5. Hard forks
+
+A "Hard Fork" is a modified version You distribute to others or publish as
+a separate ongoing project or under a different project name. Private
+internal development, unmodified mirrors and branches maintained solely
+to propose changes upstream are excluded.
+
+Before or within 30 calendar days after first distributing or publishing a
+Hard Fork, send the Licensor one written notice identifying the fork's name,
+location, material changes and upstream version or commit. For a nonpublic
+fork, a private repository identifier or product identifier suffices.
+No source disclosure, access credentials or approval are required.
+
+Use the project's designated notice channel or a written contact published
+by the Licensor. A public upstream issue is sufficient if available. If
+no channel is available, retain a dated record of the attempted notice and
+send it within 30 calendar days after learning of an available channel.
+Timely compliance with this fallback satisfies the notice requirement.
+
+6. Names and endorsement
+
+No trademark rights are granted. Without prior written permission from the
+relevant rights holder, You may not use the names or logos of the project,
+Licensor or contributors to promote a derived product or imply sponsorship
+or endorsement. Factual attribution, identification of origin and notices
+under Sections 4 and 5 are permitted.
+
+7. Termination
+
+For a material breach of Section 4 or 5, Your rights terminate only if You
+fail to correct the breach within 30 calendar days after receiving written
+notice from the Licensor identifying the breach. Correction includes
+supplying missing notices or credits to affected recipients where reasonably
+possible and correcting ongoing distributions and hosted access.
+
+Any other material breach terminates Your rights automatically upon breach.
+No cure period authorizes a use excluded by Section 3. On termination, stop
+all activities that depend on this License. Reinstatement requires written
+permission from the Licensor. Termination does not affect compliant
+recipients' independent grants or claims arising before termination.
+Sections 1 and 6 through 9 survive to the extent applicable.
+
+8. Warranty and liability
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR AND
+CONTRIBUTORS PROVIDE THE WORK AS IS, WITHOUT EXPRESS, IMPLIED OR STATUTORY
+WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+TITLE AND NON-INFRINGEMENT.
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, NEITHER THE LICENSOR NOR
+ANY CONTRIBUTOR IS LIABLE FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, LOST DATA,
+BUSINESS INTERRUPTION OR SUBSTITUTE GOODS OR SERVICES, ARISING FROM THIS
+LICENSE OR THE USE OF OR INABILITY TO USE THE WORK, WHETHER IN CONTRACT,
+TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE, EVEN IF ADVISED
+OF THE POSSIBILITY OF SUCH DAMAGE.
+
+These exclusions do not apply to liability or rights that applicable law
+does not allow the parties to exclude or limit.
+
+9. General terms
+
+If a provision is unenforceable, it is severed to the extent necessary and
+the remainder continues in effect. A waiver of one breach does not waive
+another. A separate written license controls for the activities it covers.
+Publication of a different license version does not change the terms already
+granted for a copy or automatically authorize use under the new version.
