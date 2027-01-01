@@ -85,4 +85,4 @@ Place this notice next to the project's pull request instructions before accepti
 
 > **Before you submit a pull request**
 >
-> You keep your copyright. By submitting a pull request to this repository for inclusion, you grant the project owner (@hamb1y) permission to use, modify, distribute and relicense your contribution under any future terms, including commercial and proprietary licenses, without further approval or payment. You confirm you have authority to grant these rights. Identify any third-party material and its license in the PR. See [Section 10 of the Hamb License 1.1](LICENSE).
+> You keep your copyright. By submitting a pull request to this repository for inclusion, you grant the project owner (@hamb1y) permission to use, modify, distribute and relicense your contribution under any future terms, including commercial and proprietary licenses, without further approval or payment. You confirm you have authority to grant these rights. Identify any third-party material and its license in the PR. See [Section 10 of the Hamb License 1.1](drafts/Hamb-1.1.txt).
