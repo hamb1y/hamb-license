@@ -36,3 +36,25 @@ LicenseRef-Hamb-1.0
 ## Commercial licensing
 
 Open an issue or contact the licensor via [@hamb1y](https://github.com/hamb1y) to obtain a separate commercial license.
+
+## Proposed version 1.1
+
+[Read the 1.1 draft](drafts/Hamb-1.1.txt). The published version above remains 1.0.
+The draft does not change the license of any existing release.
+
+### How the draft would apply
+
+| Scenario | Result under the draft |
+| --- | --- |
+| A company with $150 million in group revenue runs an internal coding assistant for staff. | Allowed for internal use. |
+| A startup sells an inference API powered by the Work. | Requires a separate license from the start, regardless of revenue. |
+| A $5 million group sells accounting software with an incidental summarization feature. | Allowed if model access is not the primary purpose and no separately offered feature triggers section 3.2(b). |
+| The same group reaches exactly $100 million under section 3.3. | Existing eligible offerings get a one-time 90-day transition. New offerings get no transition. |
+| A developer publishes a renamed, modified project for free. | Retain notices, credit upstream, describe changes and send the fork notice within 30 days. No approval needed. |
+| Someone uses only separately licensed upstream material. | Its own license terms govern. |
+
+### Before adopting 1.1
+
+- Identify the copyright holders, covered project and release, attribution name, upstream URL and a working notice contact in the release materials. Provide a private contact for confidential notices.
+- Check that you can license each contribution. Keep third-party licenses and notices with the release. For example, [nimblechonk's NOTICE](https://github.com/hamb1y/nimblechonk/blob/main/NOTICE) identifies MIT material from ChonkStream and a separate BSD contribution.
+- If adopted, ship the final text with the covered release, update its NOTICE and license metadata together, and give the new version its own identifier. Keep 1.0 available for earlier releases.
