@@ -58,3 +58,19 @@ The draft does not change the license of any existing release.
 - Identify the copyright holders, covered project and release, attribution name, upstream URL and a working notice contact in the release materials. Provide a private contact for confidential notices.
 - Check that you can license each contribution. Keep third-party licenses and notices with the release. For example, [nimblechonk's NOTICE](https://github.com/hamb1y/nimblechonk/blob/main/NOTICE) identifies MIT material from ChonkStream and a separate BSD contribution.
 - If adopted, ship the final text with the covered release, update its NOTICE and license metadata together, and give the new version its own identifier. Keep 1.0 available for earlier releases.
+
+### U.S. and international scope of the draft
+
+Section 2 follows the [U.S. Copyright Act](https://www.copyright.gov/title17/92chap1.html)
+and covers corresponding rights abroad. Section 9 leaves mandatory local rules
+intact. The [Berne Convention](https://www.wipo.int/treaties/en/ip/berne/)
+provides an international framework. The law applicable to a particular
+copyright claim still matters.
+
+For hosted inference, distinguish copying the software into a deployment
+image from operating the service. The former can require copyright permission.
+The latter may depend on an enforceable agreement. For commercial onboarding,
+show the terms before acceptance, obtain affirmative agreement from an
+authorized representative and keep the accepted version and date.
+See [MDY Industries v. Blizzard, Ninth Circuit](https://cdn.ca9.uscourts.gov/datastore/opinions/2011/02/17/09-15932.pdf)
+for the distinction between contract and copyright claims.
