@@ -247,18 +247,7 @@ third-party rights You do not control and submissions made before these
 terms applied. A separate signed agreement controls to the extent of any
 conflict.
 
-The Project Owner requires a signed assignment before merging a Contribution.
-Submission alone does not transfer ownership. The following assignment takes
-effect when signed by the copyright owner or its authorized representative
-in a record identifying the Project Owner, Contribution and this version:
-
-"I hereby assign to the identified Project Owner all my transferable
-copyright and related economic rights in the identified Contribution,
-worldwide for their full duration, including renewals and extensions,
-subject to prior grants and mandatory law. I retain no ownership in the
-rights transferred. Where assignment is ineffective, the license above
-continues to apply to the extent permitted by law."
-
-No assignment transfers rights the signer does not own or have authority
-to convey. Nonwaivable rights, including applicable statutory termination
-rights, remain unaffected. Section 9 applies to moral rights.
+You retain the copyright You own in Your Contribution and remain free to
+use and license it elsewhere. No separate signature or copyright transfer
+is required. This Section does not waive moral rights or other rights
+that applicable law does not permit You to waive.
