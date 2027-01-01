@@ -24,13 +24,18 @@ because they interact with or are processed by the Work.
 
 2. Permission
 
-Subject to Sections 3 through 6, the Licensor grants You a worldwide,
-non-exclusive, royalty-free license under its copyright to use, run, copy,
-modify, adapt, merge, publish, display, perform, communicate to the public,
-distribute, sublicense and sell copies of the Work in source or binary form.
-This includes local, cloud and network deployments. No payment is due under
-this License. The grant lasts for the full copyright term unless terminated
-under Section 7. Rights do not lapse through non-use.
+The Licensor grants You a worldwide, non-exclusive, royalty-free copyright
+license to reproduce the Work, prepare derivative works, distribute copies
+(including by sale), publicly display or perform the Work, communicate it
+to the public and make it available on demand. You may use, run, modify,
+merge, publish and sublicense the Work as provided here, in source or binary
+form, including in local, cloud and network deployments.
+
+Section 3 limits the scope of each grant. Permission to distribute copies
+is conditioned on the distribution requirements of Sections 4 and 5, subject
+to their deadlines and the cure provisions of Section 7. The grant lasts
+for the copyright term in each territory, subject to Section 7 and any
+statutory termination or reversion rights that cannot be waived.
 
 Each recipient of a lawfully distributed copy also receives this offer
 directly from the Licensor. Any sublicense of the Work must preserve these
@@ -38,10 +43,17 @@ terms and may grant no broader rights. You may set separate terms for Your
 own additions, provided they do not restrict the recipient's rights under
 this License in the Work. You need not disclose source code.
 
-Exercising a right that requires this License signifies acceptance of its
-conditions. Nothing here limits an exception, statutory right or permission
-You have independently of this License. All other rights are reserved.
-No express patent license is granted.
+By exercising rights that require this License after receiving notice of
+its terms, You accept those terms. To the extent a contract is formed, You
+also agree to comply with Sections 3 through 6, including for hosted services
+that do not distribute copies. A breach of a contractual obligation alone
+does not establish copyright infringement.
+
+Nothing here restricts acts independently permitted by law or another
+license. This includes fair use, fair dealing, exhaustion of rights and
+exceptions for software use, backup and interoperability where applicable.
+The Licensor reserves all rights not granted here. No express patent license
+is granted.
 
 3. Commercial scope
 
@@ -75,8 +87,11 @@ Commercial Offering if either of the following applies:
     it can also be bought in a bundle. Consider what customers can actually
     do with it and how it is marketed, regardless of its name or interface.
 
-For either excluded use, obtain a separate written license covering that
-use before proceeding, except during the transition allowed by 3.4.
+For example, the grant excludes reproducing the Work in a server image,
+preparing a derivative work or distributing copies for an excluded offering.
+If You accept this License as a contract, You also agree not to operate an
+excluded offering using the Work under this License. Obtain a separate
+written license before proceeding unless 3.4 or an independent right applies.
 A request for permission or silence from the Licensor is not permission.
 
 3.3 An "Affiliate" is an entity that controls You, that You control or that
@@ -179,7 +194,14 @@ OF THE POSSIBILITY OF SUCH DAMAGE.
 These exclusions do not apply to liability or rights that applicable law
 does not allow the parties to exclude or limit.
 
-9. General terms
+9. International application and general terms
+
+For protection claimed in the United States, the copyright rights licensed
+here are those recognized under Title 17 of the United States Code. In each
+other territory the grant covers corresponding rights under the copyright
+law applicable there. The grant extends only as far as those rights exist.
+Nothing here waives an author's moral rights or displaces mandatory local
+law. This License selects no exclusive forum or governing contract law.
 
 If a provision is unenforceable, it is severed to the extent necessary and
 the remainder continues in effect. A waiver of one breach does not waive
