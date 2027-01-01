@@ -79,4 +79,10 @@ for the distinction between contract and copyright claims.
 
 A public fork for testing a patch needs no notice, even if upstream declines the patch. If you later publish it as an independently maintained package, the 72-hour clock starts then. The separate 30-day cure period under Section 7 begins on receipt of written notice of a material breach.
 
-Before accepting contributions, name the legal person or entity receiving rights and designate the submission channel. Show Section 10 before submission. It authorizes future relicensing, including proprietary licensing. Before merging, collect a [signed assignment](drafts/Contribution-assignment.md) privately from every relevant rights holder, including an employer where applicable. Check that it covers the final changes. Keep the signed record with the exact terms and covered commits. The template does not automate merge checks or transfer earlier contributions.
+### README notice for projects adopting 1.1
+
+Place this notice next to the project's pull request instructions before accepting contributions under 1.1. Replace the owner name if needed and link Section 10 to the project's license. Earlier contributions keep their original terms.
+
+> **Before you submit a pull request**
+>
+> You keep your copyright. By submitting a pull request to this repository for inclusion, you grant the project owner (@hamb1y) permission to use, modify, distribute and relicense your contribution under any future terms, including commercial and proprietary licenses, without further approval or payment. You confirm you have authority to grant these rights. Identify any third-party material and its license in the PR. See [Section 10 of the Hamb License 1.1](LICENSE).
